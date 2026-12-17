@@ -59,7 +59,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
     { imageId: 'pogolo' },
     sdk.Mounts.of()
       .mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         subpath: null,
         mountpoint: '/data',
         readonly: false,
@@ -88,7 +88,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
     { imageId: 'nginx' },
     sdk.Mounts.of()
       .mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         subpath: null,
         mountpoint: '/data',
         readonly: true,
@@ -109,7 +109,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
     { imageId: 'nginx' },
     sdk.Mounts.of()
       .mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         subpath: null,
         mountpoint: '/data',
         readonly: false,

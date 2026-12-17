@@ -22,7 +22,7 @@ Open the **Web UI**. The **Connect your miners** card at the top lists everythin
 
 If your server has more than one address, pick the one your miners can reach from the list. Use a LAN address — miners cannot connect over Tor. If the card has no address, enable a LAN address under **Interfaces → Stratum Server** in StartOS.
 
-Use your Bitcoin address followed by a worker name as the username, for example `bc1q….worker1`. Every block found pays the address before the dot. A bare address with no worker name also works. If you set a default payout address, a username that is not a valid address mines to that default instead, with the whole username as its worker name.
+Use your Bitcoin address as the username, with an optional worker name after a dot. `bc1q….worker1` and `bc1q…` both pay the address in the username. To mine to the configured default payout address instead, enter a worker name without a Bitcoin address.
 
 ## Watching the pool
 

@@ -832,10 +832,12 @@
           : 'Shown once pogolo is running.'
 
         const payout = connection?.defaultPayoutAddress
+        const usernameHint =
+          'Blocks pay the Bitcoin address in the username. A .workerName suffix is optional.'
         setCopy('c-user', null, 'yourBitcoinAddress.workerName')
         $('c-user-hint').textContent = payout
-          ? `Use address.worker to pay the Bitcoin address in the username. A bare address or any other invalid username mines to the default payout address ${payout} instead.`
-          : 'Blocks pay the Bitcoin address in the username, so every miner must use its own address. Always add a worker name after the dot (for example .bitaxe1): pogolo 1.1.7 rejects a username that is only an address.'
+          ? `${usernameHint} To mine to the default payout address ${payout}, enter a worker name without a Bitcoin address.`
+          : usernameHint
 
         if (!connection) {
           setCopy('c-pass', null)
