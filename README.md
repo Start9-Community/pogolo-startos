@@ -93,7 +93,7 @@ All three interfaces are on the `main` host.
 | API            | `api`     | api  | 5662          | HTTP, read-only: `/api/v1/info`, `/api/v1/gophers`, `/openapi.yaml`, `/metrics` |
 | Web UI         | `ui`      | ui   | 5663          | HTTP, the package's dashboard                                                   |
 
-Stratum keeps 5661 as its external port. The API and Web UI are offered on StartOS-assigned HTTPS ports; neither requires a login.
+Stratum requests external port 5661; the dashboard shows the port StartOS assigns. The API and Web UI are offered on StartOS-assigned HTTPS ports; neither requires a login.
 
 ## Installation and First-Run Flow
 
